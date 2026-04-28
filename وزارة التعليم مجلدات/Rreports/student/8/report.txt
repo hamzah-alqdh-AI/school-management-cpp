@@ -1,0 +1,150 @@
+2462/0 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2299/8 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2310/16 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2322/24 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2323/32 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2325/40 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2328/48 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2329/56 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2332/64 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2334/72 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2337/80 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2340/88 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2338/96 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2341/104 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2352/112 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2363/120 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2365/128 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2376/136 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2477/144 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2353/152 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2349/160 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2351/168 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2347/176 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2343/184 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2429/192 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2344/200 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2391/208 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2492/216 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2368/224 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2364/232 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2405/240 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2362/248 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2358/256 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2444/264 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2380/272 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2406/280 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2378/288 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2359/296 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2379/304 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2420/312 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2356/320 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2373/328 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2459/336 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2395/344 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2421/352 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2507/360 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2374/368 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2355/376 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2366/384 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+2377/392 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - math(0 ,0 ,0 ,) - physic(0 ,0 ,0 ,) - }

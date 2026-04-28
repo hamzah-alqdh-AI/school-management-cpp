@@ -1,0 +1,150 @@
+2177/0 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2219/5 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2181/10 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2159/15 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2217/20 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2171/25 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2210/30 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2173/35 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2175/40 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2179/45 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2191/50 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2192/55 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2193/60 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2195/65 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2197/70 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2199/75 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2201/80 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2203/85 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2205/90 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2209/95 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2220/100 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2225/105 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2234/110 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2228/115 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2224/120 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2240/125 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2214/130 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2274/135 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2226/140 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2242/145 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2255/150 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2232/155 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2250/160 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2244/165 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2262/170 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2256/175 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2237/180 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2246/185 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2264/190 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2236/195 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2239/200 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2229/205 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2213/210 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2233/215 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2247/220 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2267/225 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2248/230 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2211/235 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2270/240 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+2254/245 : month 1: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 2: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }
+month 3: <absent 30> {quraan(0 ,0 ,0 ,) - islamic(0 ,0 ,0 ,) - history(0 ,0 ,0 ,) - }

@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{d9ae01e4-edf8-4a3e-9c46-0f3134f12c63}</ProjectGuid>
+    <RootNamespace>وزارةالتعليممجلدات</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\storage;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\application;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\data_structure;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\group_process;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\domain;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\shared;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\filesStorage;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\mapper;C:\Users\alqdh\Desktop\c++\وزارة التعليم مجلدات\وزارة التعليم مجلدات\reports;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="application\consoli0\addgradeall\addgradeall.cpp" />
+    <ClCompile Include="application\consoli0\addgradeone\addgradeone.cpp" />
+    <ClCompile Include="application\consoli0\addintention\addintention.cpp" />
+    <ClCompile Include="application\consoli0\addstudent\addstudent.cpp" />
+    <ClCompile Include="application\consoli0\addteatcher\addteatcher.cpp" />
+    <ClCompile Include="application\consoli0\deleteperson\deleteperson.cpp" />
+    <ClCompile Include="application\consoli0\editor\editor.cpp" />
+    <ClCompile Include="application\consoli0\getsalaryone\getsalaryone.cpp" />
+    <ClCompile Include="application\consoli0\inputID\inputID.cpp" />
+    <ClCompile Include="application\consoli0\pay_tuf\paytuf.cpp" />
+    <ClCompile Include="application\consoli0\presentS\presentS.cpp" />
+    <ClCompile Include="application\consoli0\presentT\presentT.cpp" />
+    <ClCompile Include="application\consoli0\present\present.cpp" />
+    <ClCompile Include="application\consoli0\printallS\printallS.cpp" />
+    <ClCompile Include="application\consoli0\printallT\printallT.cpp" />
+    <ClCompile Include="application\consoli0\printpresS\printpresS.cpp" />
+    <ClCompile Include="application\consoli0\printpresT\printpresT.cpp" />
+    <ClCompile Include="application\controller\controller.cpp" />
+    <ClCompile Include="application\factory\factory.cpp" />
+    <ClCompile Include="application\reqest_data\request_data.cpp" />
+    <ClCompile Include="application\service\service.cpp" />
+    <ClCompile Include="data_structure\double_LL\doubleLL.cpp" />
+    <ClCompile Include="data_structure\hash_table\hash_table.cpp" />
+    <ClCompile Include="data_structure\tree\tree.cpp" />
+    <ClCompile Include="domain\monthf\month.cpp" />
+    <ClCompile Include="domain\personf\person.cpp" />
+    <ClCompile Include="domain\personf\studentf\student.cpp" />
+    <ClCompile Include="domain\personf\teatcherf\teatcher.cpp" />
+    <ClCompile Include="domain\presentmonthf\presentmonth.cpp" />
+    <ClCompile Include="group_process\consol_input\cinpresST\cinpresST.cpp" />
+    <ClCompile Include="group_process\consol_input\CinputGrade\CinputGrade.cpp" />
+    <ClCompile Include="group_process\consol_input\cinsalary\cinsalary.cpp" />
+    <ClCompile Include="group_process\consol_input\coutdataS\coutdataS.cpp" />
+    <ClCompile Include="group_process\consol_input\coutpresS\coutpresS.cpp" />
+    <ClCompile Include="group_process\consol_input\coutpresT\coutpresT.cpp" />
+    <ClCompile Include="group_process\consol_input\coutteatcher\coutteatcher.cpp" />
+    <ClCompile Include="group_process\consol_input\justprint.cpp" />
+    <ClCompile Include="group_process\receptionG\presorabst\presorabst.cpp" />
+    <ClCompile Include="group_process\receptionG\presorabs\presorabs.cpp" />
+    <ClCompile Include="group_process\receptionG\recpresentS\recpresentS.cpp" />
+    <ClCompile Include="group_process\receptionG\recGrade\recGrade.cpp" />
+    <ClCompile Include="group_process\receptionG\recpresentT\recpresentT.cpp" />
+    <ClCompile Include="group_process\receptionG\recsalary\recsalary.cpp" />
+    <ClCompile Include="group_process\receptionG\showstudents\showstudents.cpp" />
+    <ClCompile Include="group_process\receptionG\showteatcher\showteatcher.cpp" />
+    <ClCompile Include="mapper\tostorage\tostorage.cpp" />
+    <ClCompile Include="mapper\tostruct\tostruct.cpp" />
+    <ClCompile Include="reports\report.cpp" />
+    <ClCompile Include="shared\backdoor\change.cpp" />
+    <ClCompile Include="shared\backdoor\cleanline.cpp" />
+    <ClCompile Include="shared\MIDf\MID.cpp" />
+    <ClCompile Include="storage\deletestorage\deletestorage.cpp" />
+    <ClCompile Include="storage\editorfile\editorfile.cpp" />
+    <ClCompile Include="storage\filestorage\filestorage.cpp" />
+    <ClCompile Include="storage\sqlite\add_to_table\add_to_table.cpp" />
+    <ClCompile Include="storage\sqlite\sqlite.cpp" />
+    <ClCompile Include="storage\sqlite\sqlite3\sqlite3.c" />
+    <ClCompile Include="storage\sqlite\tables\tables.cpp" />
+    <ClCompile Include="وزارة التعليم مجلدات.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="application\consoli0\addgradeall\addgradeall.h" />
+    <ClInclude Include="application\consoli0\addgradeone\addgradeone.h" />
+    <ClInclude Include="application\consoli0\addintention\addintention.h" />
+    <ClInclude Include="application\consoli0\addstudent\addstudent.h" />
+    <ClInclude Include="application\consoli0\addteatcher\addteatcher.h" />
+    <ClInclude Include="application\consoli0\consoli0.h" />
+    <ClInclude Include="application\consoli0\deleteperson\deleteperson.h" />
+    <ClInclude Include="application\consoli0\editor\editor.h" />
+    <ClInclude Include="application\consoli0\getsalaryone\getsalaryone.h" />
+    <ClInclude Include="application\consoli0\inputID\inputID.h" />
+    <ClInclude Include="application\consoli0\pay_tuf\paytuf.h" />
+    <ClInclude Include="application\consoli0\presentS\presentS.h" />
+    <ClInclude Include="application\consoli0\presentT\presentT.h" />
+    <ClInclude Include="application\consoli0\present\present.h" />
+    <ClInclude Include="application\consoli0\printallS\printallS.h" />
+    <ClInclude Include="application\consoli0\printallT\printallT.h" />
+    <ClInclude Include="application\consoli0\printpresS\printpresS.h" />
+    <ClInclude Include="application\consoli0\printpresT\printpresT.h" />
+    <ClInclude Include="application\controller\controller.h" />
+    <ClInclude Include="application\factory\factory.h" />
+    <ClInclude Include="application\reqest_data\fileC.h" />
+    <ClInclude Include="application\reqest_data\request_data.h" />
+    <ClInclude Include="application\service\fileRandC.h" />
+    <ClInclude Include="application\service\service.h" />
+    <ClInclude Include="data_structure\double_LL\doubleLL.h" />
+    <ClInclude Include="data_structure\hash_table\hash_table.h" />
+    <ClInclude Include="data_structure\struct_node\struct_node.h" />
+    <ClInclude Include="data_structure\tree\tree.h" />
+    <ClInclude Include="domain\alltypes.h" />
+    <ClInclude Include="domain\monthf\month.h" />
+    <ClInclude Include="domain\personf\person.h" />
+    <ClInclude Include="domain\personf\studentf\student.h" />
+    <ClInclude Include="domain\personf\teatcherf\teatcher.h" />
+    <ClInclude Include="domain\presentmonthf\presentmonth.h" />
+    <ClInclude Include="domain\visitorpersonf\visitorperson.h" />
+    <ClInclude Include="group_process\consol_input\cinpresST\cinpresST.h" />
+    <ClInclude Include="group_process\consol_input\CinputGrade\CinputGrade.h" />
+    <ClInclude Include="group_process\consol_input\cinsalary\cinsalary.h" />
+    <ClInclude Include="group_process\consol_input\consol_input.h" />
+    <ClInclude Include="group_process\consol_input\coutdataS\coutdataS.h" />
+    <ClInclude Include="group_process\consol_input\coutpresS\coutpresS.h" />
+    <ClInclude Include="group_process\consol_input\coutpresT\coutpresT.h" />
+    <ClInclude Include="group_process\consol_input\coutteatcher\coutteatcher.h" />
+    <ClInclude Include="group_process\consol_input\justprint.h" />
+    <ClInclude Include="group_process\receptionG\presorabst\presorabst.h" />
+    <ClInclude Include="group_process\receptionG\presorabs\presorabs.h" />
+    <ClInclude Include="group_process\receptionG\recpresentS\recpresentS.h" />
+    <ClInclude Include="group_process\receptionG\reception.h" />
+    <ClInclude Include="group_process\receptionG\recGrade\recGrade.h" />
+    <ClInclude Include="group_process\receptionG\recpresentT\recpresentT.h" />
+    <ClInclude Include="group_process\receptionG\recsalary\recsalary.h" />
+    <ClInclude Include="group_process\receptionG\showstudents\showstudents.h" />
+    <ClInclude Include="group_process\receptionG\showteatcher\showteatcher.h" />
+    <ClInclude Include="mapper\tostorage\tostorage.h" />
+    <ClInclude Include="mapper\tostruct\tostruct.h" />
+    <ClInclude Include="reports\report.h" />
+    <ClInclude Include="shared\alltypesf\alltypes.h" />
+    <ClInclude Include="shared\alltypesf\global.h" />
+    <ClInclude Include="shared\backdoor\change.h" />
+    <ClInclude Include="shared\backdoor\cleanline.h" />
+    <ClInclude Include="shared\MIDf\MID.h" />
+    <ClInclude Include="storage\deletestorage\deletestorage.h" />
+    <ClInclude Include="storage\editorfile\editorfile.h" />
+    <ClInclude Include="storage\filestorage\filestorage.h" />
+    <ClInclude Include="storage\sqlite\add_to_table\add_to_table.h" />
+    <ClInclude Include="storage\sqlite\data_bag_sql.h" />
+    <ClInclude Include="storage\sqlite\sqlite.h" />
+    <ClInclude Include="storage\sqlite\sqlite3\sqlite3.h" />
+    <ClInclude Include="storage\sqlite\tables\tables.h" />
+    <ClInclude Include="storage\storage.h" />
+    <ClInclude Include="storage\typesave.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

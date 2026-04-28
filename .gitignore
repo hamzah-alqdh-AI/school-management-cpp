@@ -1,0 +1,7 @@
+.vs/ 
+x64/ 
+*.exe 
+*.pdb 
+*.ilk 
+sqlite3.c 
+sqlite3.h 

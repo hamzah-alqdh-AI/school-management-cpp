@@ -1,0 +1,411 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="وزارة التعليم مجلدات.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="domain\monthf\month.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="domain\personf\person.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="domain\personf\studentf\student.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="domain\personf\teatcherf\teatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="domain\presentmonthf\presentmonth.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="shared\MIDf\MID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\CinputGrade\CinputGrade.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\recGrade\recGrade.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\recpresentS\recpresentS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\cinpresST\cinpresST.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\recpresentT\recpresentT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\recsalary\recsalary.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\cinsalary\cinsalary.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="data_structure\double_LL\doubleLL.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="data_structure\tree\tree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="data_structure\hash_table\hash_table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\controller\controller.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\service\service.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\factory\factory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\addteatcher\addteatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\reqest_data\request_data.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\addintention\addintention.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\addstudent\addstudent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\deleteperson\deleteperson.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\addgradeone\addgradeone.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\inputID\inputID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\addgradeall\addgradeall.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\getsalaryone\getsalaryone.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\present\present.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\presentT\presentT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\presentS\presentS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\editor\editor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\justprint.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="shared\backdoor\change.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\showstudents\showstudents.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\coutdataS\coutdataS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\printallS\printallS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\pay_tuf\paytuf.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\showteatcher\showteatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\coutteatcher\coutteatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\printallT\printallT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\presorabs\presorabs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\coutpresS\coutpresS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\printpresS\printpresS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\receptionG\presorabst\presorabst.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="group_process\consol_input\coutpresT\coutpresT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="application\consoli0\printpresT\printpresT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="storage\filestorage\filestorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="mapper\tostorage\tostorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="mapper\tostruct\tostruct.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="storage\deletestorage\deletestorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="storage\editorfile\editorfile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="shared\backdoor\cleanline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="reports\report.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="storage\sqlite\sqlite3\sqlite3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="storage\sqlite\sqlite.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="storage\sqlite\tables\tables.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="storage\sqlite\add_to_table\add_to_table.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="domain\alltypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="shared\alltypesf\alltypes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="domain\monthf\month.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="domain\personf\person.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="domain\personf\studentf\student.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="domain\personf\teatcherf\teatcher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="domain\presentmonthf\presentmonth.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="domain\visitorpersonf\visitorperson.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="shared\MIDf\MID.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\consol_input.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\CinputGrade\CinputGrade.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\reception.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\recGrade\recGrade.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\recpresentS\recpresentS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\cinpresST\cinpresST.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\recpresentT\recpresentT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\recsalary\recsalary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\cinsalary\cinsalary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="data_structure\struct_node\struct_node.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="data_structure\double_LL\doubleLL.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="data_structure\tree\tree.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="data_structure\hash_table\hash_table.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\controller\controller.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\service\service.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\factory\factory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\consoli0.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\addteatcher\addteatcher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\reqest_data\request_data.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\addintention\addintention.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\addstudent\addstudent.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\deleteperson\deleteperson.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\addgradeone\addgradeone.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\inputID\inputID.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\addgradeall\addgradeall.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\getsalaryone\getsalaryone.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\present\present.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\presentT\presentT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\presentS\presentS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\editor\editor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\justprint.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="shared\backdoor\change.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\showstudents\showstudents.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\coutdataS\coutdataS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\printallS\printallS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\pay_tuf\paytuf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\reqest_data\fileC.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\showteatcher\showteatcher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\coutteatcher\coutteatcher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\printallT\printallT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\presorabs\presorabs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\coutpresS\coutpresS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\service\fileRandC.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\printpresS\printpresS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\receptionG\presorabst\presorabst.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="group_process\consol_input\coutpresT\coutpresT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="application\consoli0\printpresT\printpresT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\storage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\filestorage\filestorage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\typesave.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="mapper\tostorage\tostorage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="mapper\tostruct\tostruct.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="shared\alltypesf\global.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\deletestorage\deletestorage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\editorfile\editorfile.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="shared\backdoor\cleanline.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="reports\report.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\sqlite\sqlite3\sqlite3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\sqlite\sqlite.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\sqlite\tables\tables.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\sqlite\add_to_table\add_to_table.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="storage\sqlite\data_bag_sql.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
